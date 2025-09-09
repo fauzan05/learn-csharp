@@ -1,0 +1,15 @@
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/bin/Debug/net8.0/hello-world
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/bin/Debug/net8.0/hello-world.deps.json
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/bin/Debug/net8.0/hello-world.runtimeconfig.json
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/bin/Debug/net8.0/hello-world.dll
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/bin/Debug/net8.0/hello-world.pdb
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/hello-world.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/hello-world.AssemblyInfoInputs.cache
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/hello-world.AssemblyInfo.cs
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/hello-world.csproj.CoreCompileInputs.cache
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/hello-world.sourcelink.json
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/hello-world.dll
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/refint/hello-world.dll
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/hello-world.pdb
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/hello-world.genruntimeconfig.cache
+/Users/fauzannurhidayat/Documents/Coding/C#/hello-world/obj/Debug/net8.0/ref/hello-world.dll
